@@ -4,6 +4,6 @@ module and_gate(
     output y
 );
 
-assign y = a & b;
+assign y = a & b;//andgate
 
 endmodule
